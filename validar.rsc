@@ -6,7 +6,7 @@ add dont-require-permissions=no name=validar owner=admin policy=\
     \n:local t [/system clock get time]\r\
     \n\r\
     \n:local url (\"https://mistyrose-tapir-587129.hostingersite.com/netvulls_\
-    panel/login_LAROSITA.txt\?v=\" . \$t)\r\
+    panel/login_ELPUENTE.txt\?v=\" . \$t)\r\
     \n\r\
     \n/tool fetch url=\$url dst-path=login.txt mode=https http-header-field=\"\
     Cache-Control: no-cache\"\r\
@@ -70,4 +70,4 @@ add dont-require-permissions=no name=validar owner=admin policy=\
     \n\r\
     \n# LIMPIAR ARCHIVO\r\
     \n/tool fetch url=(\"https://mistyrose-tapir-587129.hostingersite.com/netv\
-    ulls_panel/clear_login.php\?zona=LAROSITA\") keep-result=no"
+    ulls_panel/clear_login.php\?zona=ELPUENTE\") keep-result=no"
